@@ -2,9 +2,9 @@
 
 ## Punto 1
 
-* Las direcciones lógicas que causan fallos de página son: 1052, 2221, 5499 y 3101.
+* Las direcciones lógicas que causan fallos de página son: 1052, 2221
     * 1052 y 2221 corresponden a páginas que no tienen un marco que les corresponda, por lo que la página no está en memoria
-    * 5499 y 3101 corresponden a páginas fuera de las mostradas. Por lo que se puede asumir que dichas páginas tendrán el bit de V en 0, y no tendrán un marco correspondiente.
+    * 5499 y 3101 no corresponden a páginas del proceso, son direcciones inválidas directamente.
 
 ## Punto 2
 
