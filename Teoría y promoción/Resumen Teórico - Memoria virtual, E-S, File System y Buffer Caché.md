@@ -303,8 +303,8 @@
 ### Copy on Write
 
 * Cuando 2 procesos comparten un frame, el kernel marca esas páginas (en las tablas de los 2 procesos) como Copy on Write (COW), lo que las hace de solo lectura.
-    * Esto significa que, cuando alguno de los 2 procesos intente escribir esa página, no van a poder escribirla directamente. Esto generará un trap por error de permisos, que hace que en el momento de la escritura, se duplique la página, y los procesos van a dejar de compartir la página. Debe actualizar la tabla de páginas del proceso que la escribió, y hacer que la página del otro ya no sea COW.
-* Consecuencia: a nivel frames, un fork tiene costo 0 hasta que el nuevo proceso empiece a escribir frames.
+    * Esto significa que, cuando alguno de los 2 procesos intente escribir esa página, no van a poder escribirla directamente. Esto generará un trap por error de permisos, que hace que en el momento de la escritura, se duplique la página, y los procesos van a dejar de compartir la página. Debe actualizar la tabla de páginas del proceso que la escribió, y hacer que la página del otro ya no sea COW (si es que solo la compartían esos 2 procesos).
+* **Consecuencia**: a nivel frames, un fork tiene costo 0 hasta que el nuevo proceso empiece a escribir frames.
 
 ### Implementación de área de SWAP
 
