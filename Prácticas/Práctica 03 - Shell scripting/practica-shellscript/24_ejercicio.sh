@@ -5,7 +5,7 @@ if [ $# -gt 1 ]; then
     exit 1
 fi
 
-miembrosUsers=$(grep "^adm:" /etc/group | cut -d: -f4 | tr "," "\n")
+miembrosUsers=$(grep "^users:" /etc/group | cut -d: -f4 | tr "," "\n")
 tamanio=0
 arreglo=()
 
