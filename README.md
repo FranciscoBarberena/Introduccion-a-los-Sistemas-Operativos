@@ -13,9 +13,15 @@
 * [Resúmenes teóricos](https://github.com/FranciscoBarberena/Introduccion-a-los-Sistemas-Operativos/tree/main/Promoci%C3%B3n/Res%C3%BAmenes)
 * [Guías de temas teóricos (proporcionadas por la cátedra)](https://github.com/FranciscoBarberena/Introduccion-a-los-Sistemas-Operativos/tree/main/Promoci%C3%B3n/Gu%C3%ADas%20temas%20te%C3%B3ricos)
 
+## Parciales
+
 ## Material
 
 ### Práctica
 
-* Diapositivas de la práctica
-* Material extra de la práctica 1
+* [Diapositivas de la práctica](https://github.com/FranciscoBarberena/Introduccion-a-los-Sistemas-Operativos/tree/main/Material/Pr%C3%A1ctica)
+* [Material extra de la práctica 1 (conceptos básicos GNU/Linux y UEFI)](https://github.com/FranciscoBarberena/Introduccion-a-los-Sistemas-Operativos/tree/main/Material/Pr%C3%A1ctica/Material%20extra%20-%20pr%C3%A1ctica%201%20(conceptos%20b%C3%A1sicos%20y%20UEFI))
+
+### Teoría
+
+* [Diapositivas de la teoría](https://github.com/FranciscoBarberena/Introduccion-a-los-Sistemas-Operativos/tree/main/Material/Teor%C3%ADa)
