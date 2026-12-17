@@ -10,7 +10,12 @@
 
 ## Promoción
 
-* 
+* [Resúmenes teóricos](https://github.com/FranciscoBarberena/Introduccion-a-los-Sistemas-Operativos/tree/main/Promoci%C3%B3n/Res%C3%BAmenes)
+* [Guías de temas teóricos (proporcionadas por la cátedra)](https://github.com/FranciscoBarberena/Introduccion-a-los-Sistemas-Operativos/tree/main/Promoci%C3%B3n/Gu%C3%ADas%20temas%20te%C3%B3ricos)
 
 ## Material
 
+### Práctica
+
+* Diapositivas de la práctica
+* Material extra de la práctica 1
